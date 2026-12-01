@@ -49,6 +49,7 @@ var SITE_CONFIG = {
        published 是否公开，false 时不会出现在列表里
   */
   posts: [
+    {"slug": "note-20261202-5", "title": "测试发布", "date": "2026-12-02", "category": "笔记", "tags": ["硬件学习"], "excerpt": "测试发布", "published": true},
     {
       slug: 'hello-world',
       title: '你好，世界：这个博客的第一篇文章',
